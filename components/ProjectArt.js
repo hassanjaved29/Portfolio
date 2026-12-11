@@ -86,6 +86,62 @@ const art = {
       <path d="M255 174 C 240 164 236 156 236 150 A 9 9 0 0 1 255 148 A 9 9 0 0 1 274 150 C 274 156 270 164 255 174 Z" fill="currentColor" />
     </>
   ),
+
+  // A web app dashboard: sidebar, stat cards and a line chart
+  webapp: (
+    <>
+      <rect x="30" y="18" width="260" height="164" rx="10" stroke={W} />
+      <line x1="84" y1="18" x2="84" y2="182" stroke={W} />
+      <rect x="44" y="34" width="28" height="6" rx="3" fill="currentColor" />
+      <rect x="44" y="52" width="28" height="6" rx="3" fill={WF} />
+      <rect x="44" y="70" width="28" height="6" rx="3" fill={WF} />
+      <rect x="44" y="88" width="28" height="6" rx="3" fill={WF} />
+      <rect x="98" y="34" width="56" height="34" rx="5" stroke={W} />
+      <rect x="162" y="34" width="56" height="34" rx="5" stroke={W} />
+      <rect x="226" y="34" width="52" height="34" rx="5" stroke={W} />
+      <rect x="106" y="42" width="24" height="5" rx="2" fill="currentColor" opacity="0.7" />
+      <rect x="170" y="42" width="24" height="5" rx="2" fill={W} />
+      <rect x="234" y="42" width="24" height="5" rx="2" fill={W} />
+      <rect x="106" y="53" width="34" height="7" rx="3" fill={WF} />
+      <rect x="170" y="53" width="34" height="7" rx="3" fill={WF} />
+      <rect x="234" y="53" width="30" height="7" rx="3" fill={WF} />
+      <rect x="98" y="80" width="180" height="88" rx="6" stroke={W} />
+      <path d="M108 150 L134 130 L158 138 L186 110 L214 120 L242 96 L268 104 L268 160 L108 160 Z" fill="currentColor" opacity="0.12" stroke="none" />
+      <path d="M108 150 L134 130 L158 138 L186 110 L214 120 L242 96 L268 104" stroke="currentColor" strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
+      <circle cx="186" cy="110" r="3.5" fill="currentColor" />
+      <circle cx="242" cy="96" r="3.5" fill="currentColor" />
+      <line x1="108" y1="160" x2="268" y2="160" stroke={WF} />
+    </>
+  ),
+
+  // Two phone screens with a list view and a confirmation card, plus code brackets
+  app: (
+    <>
+      <rect x="70" y="22" width="86" height="156" rx="14" stroke="currentColor" strokeWidth="2" />
+      <line x1="100" y1="32" x2="126" y2="32" stroke={W} strokeWidth="3" strokeLinecap="round" />
+      <rect x="82" y="46" width="40" height="6" rx="3" fill="currentColor" />
+      <circle cx="92" cy="76" r="6" fill="currentColor" opacity="0.5" />
+      <rect x="104" y="70" width="40" height="5" rx="2" fill={W} />
+      <rect x="104" y="79" width="28" height="4" rx="2" fill={WF} />
+      <circle cx="92" cy="104" r="6" fill="currentColor" opacity="0.35" />
+      <rect x="104" y="98" width="40" height="5" rx="2" fill={W} />
+      <rect x="104" y="107" width="28" height="4" rx="2" fill={WF} />
+      <circle cx="92" cy="132" r="6" fill="currentColor" opacity="0.2" />
+      <rect x="104" y="126" width="40" height="5" rx="2" fill={W} />
+      <rect x="104" y="135" width="28" height="4" rx="2" fill={WF} />
+      <rect x="82" y="152" width="62" height="16" rx="8" fill="currentColor" />
+      <rect x="176" y="40" width="86" height="140" rx="14" stroke={W} />
+      <rect x="188" y="58" width="62" height="50" rx="6" fill="rgba(34,227,255,0.12)" stroke="currentColor" strokeOpacity="0.5" />
+      <circle cx="219" cy="83" r="11" stroke="currentColor" strokeWidth="2" />
+      <path d="M213.5 83 L217.5 87 L225 78.5" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <rect x="188" y="120" width="44" height="5" rx="2" fill={W} />
+      <rect x="188" y="132" width="62" height="4" rx="2" fill={WF} />
+      <rect x="188" y="142" width="50" height="4" rx="2" fill={WF} />
+      <path d="M272 30 L262 40 L272 50" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M288 30 L298 40 L288 50" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M284 28 L276 52" stroke={W} strokeWidth="2" strokeLinecap="round" />
+    </>
+  ),
 };
 
 export default function ProjectArt({ name, label }) {

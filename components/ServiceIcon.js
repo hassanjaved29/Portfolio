@@ -22,6 +22,14 @@ const icons = {
       <path d="M14 5 L10 19" />
     </>
   ),
+  app: (
+    <>
+      <rect x="7" y="3" width="10" height="18" rx="2" />
+      <path d="M10.5 9.5 L9 11.2 L10.5 12.9" />
+      <path d="M13.5 9.5 L15 11.2 L13.5 12.9" />
+      <line x1="10.5" y1="18" x2="13.5" y2="18" />
+    </>
+  ),
   network: (
     <>
       <circle cx="12" cy="5" r="2.5" />

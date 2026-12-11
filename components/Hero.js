@@ -34,7 +34,8 @@ export default function Hero() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.8, duration: 0.8 }}
           >
-            {profile.tagline} Based in {profile.location}.
+            {profile.tagline}
+            <span className="hero-place">{profile.location}</span>
           </motion.p>
 
           <motion.div

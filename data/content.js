@@ -4,27 +4,38 @@
 export const profile = {
   name: "Hassan Javed Abbasi",
   shortName: "HJA",
-  tagline: "Video editor, graphic designer and WordPress developer.",
+  // The hero shows the tagline on the first line and the location on the second line.
+  tagline: "Web & App Developer | WordPress Specialist | Video Editor | Graphic Designer",
   location: "Islamabad, Pakistan",
   email: "hassan.javed2003@gmail.com",
   phone: "+92 323 3282323",
   phoneLink: "+923233282323",
   about: [
-    "I'm a freelancer who turns rough ideas into finished videos, brands and websites.",
-    "I'm also a Computer Science student, so I care about how things work behind the screen as well as how they look.",
+    "I'm a programmer and freelance creative who turns ideas into working apps, websites, finished videos and brands.",
+    "I write code in Python, C++, Java and C#, and I'm studying Computer Science, so I care about how things work behind the screen as well as how they look.",
   ],
   skills: [
+    "Python",
+    "C++",
+    "Java",
+    "C#",
+    "WordPress",
+    "WooCommerce",
     "Premiere Pro",
     "After Effects",
     "Photoshop",
     "Illustrator",
-    "WordPress",
-    "WooCommerce",
     "Networking",
   ],
 };
 
+// icon must be one of: "video", "design", "web", "app", "network"
 export const services = [
+  {
+    title: "Web and app development",
+    icon: "app",
+    text: "Websites, web apps and mobile apps, built from planning to launch in Python, Java, C# and modern web tools.",
+  },
   {
     title: "Video editing",
     icon: "video",
@@ -47,10 +58,25 @@ export const services = [
   },
 ];
 
-// category must be one of: "Video", "Design", "Web"
-// art: the illustration shown on the card: "video", "brand", "web" or "social"
+// category must be one of: "Video", "Design", "Web", "App"
+// art: the illustration shown on the card: "video", "brand", "web", "social", "webapp" or "app"
 // image (optional): add e.g. image: "/my-project.jpg" (file in /public) to show your own screenshot instead
+// NOTE: the two "Web Application" and "Mobile App" cards are placeholders. Replace the title, text and link with your real projects.
 export const projects = [
+  {
+    title: "Web Application",
+    category: "Web",
+    art: "webapp",
+    text: "A full web app with a database, user accounts and a dashboard that works on any screen.",
+    link: "#",
+  },
+  {
+    title: "Mobile App",
+    category: "App",
+    art: "app",
+    text: "An Android app with a clean interface, built and tested from idea to release.",
+    link: "#",
+  },
   {
     title: "Video Editing Showcase",
     category: "Video",
@@ -81,4 +107,4 @@ export const projects = [
   },
 ];
 
-export const categories = ["All", "Video", "Design", "Web"];
+export const categories = ["All", "Web", "App", "Video", "Design"];
